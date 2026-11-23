@@ -1256,6 +1256,8 @@ Fri, Nov 27 |            | No class (Thanksgiving break)
 A study is **statistically powerful** if the sample size is large enough so that random error probably won't cause a Type II error.  You can tell if a test is powerful by estimating the margin of error of a confidence interval with plausible data and making sure it is smaller than the **effect size** you hope to find.  
 </div>
 
+In class we talked about how random error is like *noise* that can drown out the *signal* which is the effect size that we are looking for. 
+
 We did this workshop in class:
 
 * **Workshop.** [Effect size & power](EffectSize.pdf)

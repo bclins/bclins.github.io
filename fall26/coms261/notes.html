@@ -4992,9 +4992,8 @@ solve them.</p>
 <p><strong>Example:</strong> <a href="PracticalExam.pdf">Practical exam
 questions</a></p>
 <h4 id="inheritance">Inheritance</h4>
-<p>If you have a class, sometimes you want to create a specialized
-version of that class. This is called a <strong>subclass</strong>. Here
-is an example:</p>
+<p>A <strong>subclass</strong> is a specialized version of another class
+(called the <strong>superclass</strong>). Here is an example:</p>
 <div class="sourceCode" id="cb122"><pre
 class="sourceCode python"><code class="sourceCode python"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Counter(<span class="bu">dict</span>):</span>
 <span id="cb122-2"><a href="#cb122-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, iterator):</span>
@@ -5005,15 +5004,16 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb122-1"><a 
 <span id="cb122-7"><a href="#cb122-7" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>[item] <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb122-8"><a href="#cb122-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb122-9"><a href="#cb122-9" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> Counter([<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>])</span>
-<span id="cb122-10"><a href="#cb122-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)</span>
-<span id="cb122-11"><a href="#cb122-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">type</span>(x))</span>
-<span id="cb122-12"><a href="#cb122-12" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> key, val <span class="kw">in</span> x.items():</span>
-<span id="cb122-13"><a href="#cb122-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(key, val) </span></code></pre></div>
-<p>Notice that we are redefining the way the class initialization
-function works here. Instead of working the same way as the
-<code>dict</code> function, now it uses this new feature. But aside from
-that, <code>Counter</code> objects will <strong>inherit</strong> the
-same methods as a dictionary object.</p>
+<span id="cb122-10"><a href="#cb122-10" aria-hidden="true" tabindex="-1"></a>y <span class="op">=</span> Counter(<span class="st">&quot;banana&quot;</span>)</span>
+<span id="cb122-11"><a href="#cb122-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)</span>
+<span id="cb122-12"><a href="#cb122-12" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(y)</span>
+<span id="cb122-13"><a href="#cb122-13" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">type</span>(x))</span>
+<span id="cb122-14"><a href="#cb122-14" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x.values())</span></code></pre></div>
+<p>Notice that we are redefining how the class initialization function
+works here. Instead of working the same way as the <code>dict</code>
+function, now it returns the counts for a single iterable. But aside
+from that, <code>Counter</code> objects will <strong>inherit</strong>
+the same methods as a dictionary object.</p>
 <h4 id="practice-11">Practice</h4>
 <ol type="1">
 <li>Create a class called <code>Rectangle</code> that has two

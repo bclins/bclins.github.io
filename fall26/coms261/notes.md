@@ -3522,7 +3522,7 @@ Today we talked about the practical exams that we'll be doing after the break.  
 
 #### Inheritance
 
-If you have a class, sometimes you want to create a specialized version of that class.  This is called a **subclass**. Here is an example: 
+A **subclass** is a specialized version of another class (called the **superclass**). Here is an example: 
 
 ```python
 class Counter(dict):
@@ -3534,13 +3534,14 @@ class Counter(dict):
                 self[item] = 1
 
 x = Counter([1,1,1,2,2,2,2,3,3,3])
+y = Counter("banana")
 print(x)
+print(y)
 print(type(x))
-for key, val in x.items():
-    print(key, val) 
+print(x.values())
 ```
 
-Notice that we are redefining the way the class initialization function works here.  Instead of working the same way as the `dict` function, now it uses this new feature.  But aside from that, `Counter` objects will **inherit** the same methods as a dictionary object.
+Notice that we are redefining how the class initialization function works here.  Instead of working the same way as the `dict` function, now it returns the counts for a single iterable.  But aside from that, `Counter` objects will **inherit** the same methods as a dictionary object.
 
 #### Practice
 
