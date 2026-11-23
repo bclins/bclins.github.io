@@ -3513,9 +3513,48 @@ Wed, Nov 25 |  | Thanksgiving break, no class
 Thu, Nov 26 |  | Thanksgiving break, no class
 Fri, Nov 27 |  | Thanksgiving break, no class
 
-<!--
-### Mon, Nov 25
+### Mon, Nov 23
 
+Today we talked about the practical exams that we'll be doing after the break.  I'll work out a (semi-random) schedule for the practical exams, but basically everyone will have a 15 minute time slot on one class time between Wednesday, Dec 2 and Monday, Dec 7.  During that time slot, you'll have to show me how to solve as many small coding exercises as you can.  I'll give you a grade based on how many exercises you can solve, how challenging the exercises are, and how much help you need to solve them.  
+
+**Example:** [Practical exam questions](PracticalExam.pdf)
+
+
+#### Inheritance
+
+If you have a class, sometimes you want to create a specialized version of that class.  This is called a **subclass**. Here is an example: 
+
+```python
+class Counter(dict):
+    def __init__(self, iterator):
+        for item in iterator:
+            if item in self:
+                self[item] += 1
+            else:
+                self[item] = 1
+
+x = Counter([1,1,1,2,2,2,2,3,3,3])
+print(x)
+print(type(x))
+for key, val in x.items():
+    print(key, val) 
+```
+
+Notice that we are redefining the way the class initialization function works here.  Instead of working the same way as the `dict` function, now it uses this new feature.  But aside from that, `Counter` objects will **inherit** the same methods as a dictionary object.
+
+#### Practice
+
+1. Create a class called `Rectangle` that has two attributes: `length` and `width`.  Create two methods called `perimeter` and `area`.  Then define a subclass called `Square` that has its own initialization function.  Test it to make sure that the area and perimeter functions still work. 
+
+<!--
+You should cover the **Liskov substitution principle**.  You should always make sure that the subclass is usable everywhere that the superclass can be used.  Give an example where you break this rule by overriding a method.  Then describe the correct way to override a method so that the inputs are allowed to be supertypes of the old inputs and the outputs must be subtypes of the old output.  Maybe use scale and translate methods for squares & rectangles?  
+-->
+
+<!--
+See this comment <https://stackoverflow.com/questions/18405618/extending-built-in-python-dict-class> to understand the `super(Counter, self).__init__()` line.
+
+
+<!--
 Today we introduced **inheritance**.  We started by drawing some shapes using the **Tkinter** module.  
 
 ```python

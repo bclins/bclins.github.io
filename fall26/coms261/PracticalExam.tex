@@ -1,0 +1,219 @@
+\documentclass[11pt]{exam}
+%\usepackage[empty]{fullpage}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{tikz}
+\usepackage{soul}
+\usepackage{listings}
+\usepackage{inconsolata}
+\usepackage[T1]{fontenc}
+\lstset{basicstyle=\ttfamily}
+
+\newcommand{\ds}{\displaystyle}
+
+\lstset{
+    %numbers=left,
+    frame=l,
+    basicstyle=\ttfamily\small,
+    language=Python,
+    showstringspaces=false,
+    columns=fullflexible, 
+    keepspaces=true
+}
+
+\begin{document}
+\pagestyle{empty}
+\subsection*{Practical Exam Questions \hfill COMS 261}
+
+\textit{Here are questions similar to ones that you might be asked during your practical exam.  You'll be asked to solve 3 or 4 questions during a 15 minute in person session. }
+%\begin{itemize}
+%\item An A on the practical exam means you can solve \textbf{any} question I ask, without help.
+%\item A B on the practical exam means you can solve any medium level question. 
+%\item A C on the practical exam means you can solve any easy level question. 
+%\end{itemize}
+
+
+\begin{questions}
+\question (\textbf{Easy}) Make a list with all of the odd integers between 0 and 100. 
+
+\question (\textbf{Easy}) Add up all of the numbers from 1 to 500.  
+
+\question (\textbf{Easy}) Find the remainder of 366 divided by 52. 
+
+\question (\textbf{Easy}) Write a function \lstinline{triangle(n)} that prints a right triangle of asterisks with \lstinline{n} rows. For example, \lstinline{triangle(3)} should print
+\begin{lstlisting}
+*
+**
+***
+\end{lstlisting}
+
+\question (\textbf{Easy}) Given a string \lstinline{s}, print the first three and the last three characters of \lstinline{s}. 
+
+\question (\textbf{Easy}) Create a dictionary to store the names and ages of these people: Alice, who is 40, Bob who is 63, and Charlie who is 27. Then modify the dictionary by adding Daisy who is 36 and increasing Alice's age by 1. 
+
+\question (\textbf{Easy}) Make a list of all of the positive perfect cubes (1, 8, 27, 64, ...) up to $100^3$. 
+
+\question (\textbf{Easy}) Write a function \lstinline{is_even(n)} that returns \lstinline{True} if \lstinline{n} is even and \lstinline{False} otherwise.
+
+\question (\textbf{Easy}) How would you print a string \lstinline{s} backwards? For example, if \lstinline{s = "Hello!"}, you should print \lstinline{!olleH}.  
+
+\question (\textbf{Medium}) Write a function called \lstinline{product(nums)} that multiplies all the numbers in a list and returns the result. 
+
+\question (\textbf{Medium}) Write a function that inputs a list and returns a list with the same elements, but no repeats.  For example, \lstinline{[1, 2, 2, 3, 4, 3]} should become \lstinline{[1, 2, 3, 4]}.
+
+\question (\textbf{Medium}) Write a function called \lstinline{square(n)} that prints a hollow square made out of \lstinline{n} asterisks on a side. For example, \lstinline{square(4)} should print:
+
+\begin{lstlisting}
+****
+*  *
+*  *
+****
+\end{lstlisting}
+
+\question (\textbf{Medium}) Make a function \lstinline{print_every_other(items)} that prints every other item in a list. 
+\vfill
+
+\question (\textbf{Medium}) Write a function \lstinline{time_string(mins)} that converts minutes into a string with hours and minutes separated by a colon (:).  For example, \lstinline{time_string(90)} should return \lstinline{"1:30"}. 
+\vfill
+
+\question (\textbf{Medium}) A dinner buffet costs \$30 for adults, \$20 for seniors (65 and older), and \$15 for children (12 and under).  Write a function \lstinline{price(age)} that returns the price of dinner as a function of someone's age. 
+
+\question (\textbf{Medium}) Write a function \lstinline{combine_to_dict(list1, list2)}. It should input two lists (that are the same lengths) and return a dictionary with the first list as the keys and the second list as the values. 
+
+\question (\textbf{Medium}) Write a function \lstinline{difference(xs, ys)} that inputs two lists of numbers (both the same length) and returns a new list with each number in \lstinline{xs} minus the corresponding number in \lstinline{ys}. For example, \lstinline{difference([4, 5, 6], [3, 2, 1])} should return \lstinline{[1, 3, 5]}.  You can assume both input lists are the same length.
+
+\question (\textbf{Medium}) Write a function \lstinline{second_smallest(nums)} that returns the second smallest number in a list.
+
+\question (\textbf{Medium}) Write a function \lstinline{indices_of(sequence, target)} that returns a list of every index where \lstinline{target} appears in \lstinline{sequence}. 
+
+\question (\textbf{Medium}) Write a function \lstinline{are_anagrams(a, b)} that returns \lstinline{True} if two words contain exactly the same letters with the same counts. 
+
+\question (\textbf{Medium}) Write a function \lstinline{is_palindrome(s)} that returns \lstinline{True} if a string reads the same forwards and backwards, ignoring capitalization. For example, \lstinline{is_palindrome("Kayak")} should return \lstinline{True}.
+
+\question (\textbf{Medium}) Write a function \lstinline{count_vowels(s)} that returns the number of vowels in a string, ignoring case.
+
+\question (\textbf{Medium}) Write a function \lstinline{most_common(items)} that returns the element that appears most often in a list. Hint: Use the \lstinline{.count()} method. 
+
+\question (\textbf{Hard}) Write a function \lstinline{is_prime(n)} that returns \lstinline{True} if \lstinline{n} is a prime number (only divisible by 1 and itself).  Use it to make a list of all prime numbers from 2 to 1000. 
+
+\question (\textbf{Hard}) Write a function \lstinline{future_day(current, n)} that inputs the current day of the week (\lstinline{"Sun"}, \lstinline{"Mon"}, \lstinline{"Tue"}, \lstinline{"Wed"}, \lstinline{"Thu"}, \lstinline{"Fri"}, or \lstinline{"Sat"}) and returns what day of the week it will be \lstinline{n} days in the future. For example \lstinline{future_day("Fri", 2)} should return \lstinline{"Sun"}. 
+
+\question (\textbf{Hard}) Write a function to find the median of a list of numbers.  Hint: You'll have to check if the length of the list is even or odd.
+
+\question (\textbf{Hard}) A string contains numbers separated by commas and semicolons like this:
+\begin{center}
+\lstinline{"1,2,3,4;5,6,7,8;9,10,11,12"}
+\end{center}
+Write a function to convert strings like this into a list of lists like this:
+\begin{center}
+\lstinline{[[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]}
+\end{center}
+Each sublist should contain numbers that we separated by commas in the original string and the semicolons indicate where to cut the string into sublists.
+
+
+\question (\textbf{Hard}) Suppose you have a list \lstinline{data = [("Jan 1", 48), ("Jan 2", 48), ...]} which contains tuples with a date string and the average high temperature in Fahrenheit for Farmville, VA on that date.  Write a function \lstinline{monthly_average(month, data)} that will return the average high temperature for any given month. 
+
+\question (\textbf{Hard}) Write a function \lstinline{transpose(array)} that takes a list of lists representing a 2-dimensional array of rows and columns and returns its transpose (where each row becomes a column and each column becomes a row). For example, \lstinline{[[1, 2, 3], [4, 5, 6]]} becomes \lstinline{[[1, 4], [2, 5], [3, 6]]}.
+
+\question (\textbf{Hard}) The function \lstinline{nchoosek(n, k)} is defined by the following rules:
+
+\begin{itemize}
+\item \lstinline{n} and \lstinline{k} are integers with \lstinline{0} $\le$ \lstinline{k} $\le$ \lstinline{n}.
+
+\item \lstinline{nchoosek(n, 0)} and \lstinline{nchoosek(n, n)} both return 1. 
+
+\item \lstinline{nchoosek(n, k)} is equal to \lstinline{nchoosek(n - 1, k - 1) + nchoosek(n - 1, k)}. 
+\end{itemize}
+
+Write a recursive function to calculate \lstinline{nchoosek(n, k)}. 
+
+
+
+%\fullwidth{\textbf{AI (Claude 5.5) suggested problems}}
+
+% ---------- Conditionals and loops ----------
+
+%\question (\textbf{Medium}) Print the numbers from 1 to 30, but for multiples of 3 print \lstinline{"Fizz"} instead, for multiples of 5 print \lstinline{"Buzz"}, and for multiples of both print \lstinline{"FizzBuzz"}.
+
+%\question (\textbf{Easy}) \hl{Too slow to write... but maybe something similar?} Write a function \lstinline{grade(score)} that converts a numeric score into a letter grade: 90 or above is \lstinline{"A"}, 80--89 is \lstinline{"B"}, 70--79 is \lstinline{"C"}, 60--69 is \lstinline{"D"}, and anything lower is \lstinline{"F"}.
+
+%\question (\textbf{Medium}) Use a \lstinline{while} loop to find the smallest power of 2 that is greater than 10,000. 
+
+%\question (\textbf{Medium}) Write a function \lstinline{collatz_steps(n)} that counts how many steps it takes to reach 1 by repeatedly applying this rule: if $n$ is even, divide it by 2; if $n$ is odd, replace it with $3n+1$. For example, \lstinline{collatz_steps(6)} should return 8.
+
+% ---------- Strings ----------
+%\question (\textbf{Easy}) Given a string \lstinline{s}, write one line of code that reverses it. Then use slicing to print its first three and last three characters.
+
+
+%\question (\textbf{Medium}) Write a function \lstinline{title_case(sentence)} that capitalizes the first letter of every word in a sentence without using the built-in \lstinline{.title()} method.
+
+
+%\question (\textbf{Hard}) Write a function \lstinline{caesar(text, shift)} that shifts every letter in \lstinline{text} forward by \lstinline{shift} positions in the alphabet (wrapping around from \lstinline{"z"} to \lstinline{"a"}), leaving non-letters unchanged. Preserve uppercase and lowercase.
+
+% ---------- Frequency counting and sets ----------
+%\question (\textbf{Medium}) Write a function \lstinline{count_words(text)} that returns a dictionary mapping each word in a string to the number of times it appears.
+
+
+%\question (\textbf{Medium}) Given two lists, write a function that returns the elements that appear in both lists, with no repeats. Then write a second version that returns the elements that appear in exactly one of the lists. (Hint: sets.)
+
+
+% ---------- Sorting, zip, enumerate ----------
+%\question (\textbf{Medium}) \hl{I like} Given a list \lstinline{fruits = ["apple", "orange", "watermelon", "banana", "cherry", "pear", "fig", "kiwi"]}, sort it alphabetically, and then sort it by word length.
+
+%\question (\textbf{Medium}) Given a dictionary of names and ages (like the one from the earlier problem), print the names sorted from oldest to youngest.
+
+
+%\question (\textbf{Medium}) Use \lstinline{zip} to compute the dot product of two lists of numbers of equal length.
+
+% ---------- Comprehensions ----------
+%\question (\textbf{Easy}) Rewrite your solution to the odd integers problem as a single list comprehension. Then use another comprehension to make a list of the squares of the even numbers from 1 to 50.
+
+%\question (\textbf{Medium}) Use a dictionary comprehension to build a dictionary mapping each integer from 1 to 10 to its square.
+
+% ---------- Nested loops and 2D lists ----------
+
+%\question (\textbf{Medium}) Write a function \lstinline{transpose(matrix)} that takes a list of lists representing a matrix and returns its transpose. For example, \lstinline{[[1, 2, 3], [4, 5, 6]]} becomes \lstinline{[[1, 4], [2, 5], [3, 6]]}.
+
+%\question (\textbf{Hard}) Write a function \lstinline{is_prime(n)} and use it to make a list of all primes below 200. Then improve your function so it only checks divisors up to $\sqrt{n}$.
+
+% ---------- Functions: defaults, recursion ----------
+%\question (\textbf{Medium}) Write a function \lstinline{power(base, exp=2)} with a default exponent. Call it with and without the second argument, and with a keyword argument.
+
+%\question (\textbf{Medium}) Write a recursive function \lstinline{factorial(n)}. Then write a recursive function \lstinline{fib(n)} that returns the $n$th Fibonacci number.
+%
+%\question (\textbf{Hard}) Write a recursive function \lstinline{flatten(nested)} that turns a list with arbitrarily nested lists, like \lstinline{[1, [2, [3, 4]], 5]}, into a flat list \lstinline{[1, 2, 3, 4, 5]}.
+%
+%\question (\textbf{Hard}) Write a function \lstinline{binary_search(sorted_list, target)} that returns the index of \lstinline{target} (or \lstinline{-1} if it is missing) by repeatedly halving the search range. 
+
+% ---------- Exceptions ----------
+%\question (\textbf{Medium}) Write a function \lstinline{safe_divide(a, b)} that returns \lstinline{a / b}, but returns \lstinline{None} instead of crashing when \lstinline{b} is zero.
+%
+%\question (\textbf{Medium}) Write a function \lstinline{parse_int(s)} that converts a string to an integer, returning \lstinline{None} if the string is not a valid integer. Use \lstinline{try}/\lstinline{except}.
+
+% ---------- File I/O ----------
+%\question (\textbf{Medium}) Write a function \lstinline{count_lines(filename)} that returns the number of lines in a text file. Use a \lstinline{with} statement.
+%
+%\question (\textbf{Hard}) A file \lstinline{scores.csv} has lines like \lstinline{Alice,90,85,77}. Write a function that reads the file and returns a dictionary mapping each name to the average of their scores. Then write the results to a new file, one name and average per line.
+
+% ---------- Classes ----------
+%\question (\textbf{Medium}) Create a class \lstinline{Rectangle} with a constructor taking \lstinline{width} and \lstinline{height}, and methods \lstinline{area()} and \lstinline{perimeter()}.
+%
+%\question (\textbf{Hard}) Create a class \lstinline{BankAccount} with a balance, a \lstinline{deposit(amount)} method, and a \lstinline{withdraw(amount)} method that raises a \lstinline{ValueError} if there are insufficient funds. Add a \lstinline{__str__} method that displays the balance.
+
+% ---------- Testing and debugging ----------
+%\question (\textbf{Easy}) The function below is supposed to return the largest number in a list, but it has a bug. Find and fix it.
+%\begin{lstlisting}
+%def largest(nums):
+%    best = 0
+%    for n in nums:
+%        if n > best:
+%            best = n
+%    return best
+%\end{lstlisting}
+%(Hint: try it on \lstinline{[-5, -2, -9]}.)
+%
+%\question (\textbf{Medium}) Write three \lstinline{assert} statements that test your \lstinline{median} function, including one edge case (such as a list with one element or an even number of elements).
+\end{questions}
+
+
+
+\end{document}

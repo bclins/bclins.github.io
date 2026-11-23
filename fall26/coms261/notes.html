@@ -4980,9 +4980,57 @@ href="https://greenteapress.com/thinkpython2/thinkpython2.pdf#chapter.17">TP17</
 </tr>
 </tbody>
 </table>
+<h3 id="mon-nov-23">Mon, Nov 23</h3>
+<p>Today we talked about the practical exams that we’ll be doing after
+the break. I’ll work out a (semi-random) schedule for the practical
+exams, but basically everyone will have a 15 minute time slot on one
+class time between Wednesday, Dec 2 and Monday, Dec 7. During that time
+slot, you’ll have to show me how to solve as many small coding exercises
+as you can. I’ll give you a grade based on how many exercises you can
+solve, how challenging the exercises are, and how much help you need to
+solve them.</p>
+<p><strong>Example:</strong> <a href="PracticalExam.pdf">Practical exam
+questions</a></p>
+<h4 id="inheritance">Inheritance</h4>
+<p>If you have a class, sometimes you want to create a specialized
+version of that class. This is called a <strong>subclass</strong>. Here
+is an example:</p>
+<div class="sourceCode" id="cb122"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb122-1"><a href="#cb122-1" aria-hidden="true" tabindex="-1"></a><span class="kw">class</span> Counter(<span class="bu">dict</span>):</span>
+<span id="cb122-2"><a href="#cb122-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">def</span> <span class="fu">__init__</span>(<span class="va">self</span>, iterator):</span>
+<span id="cb122-3"><a href="#cb122-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> item <span class="kw">in</span> iterator:</span>
+<span id="cb122-4"><a href="#cb122-4" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> item <span class="kw">in</span> <span class="va">self</span>:</span>
+<span id="cb122-5"><a href="#cb122-5" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>[item] <span class="op">+=</span> <span class="dv">1</span></span>
+<span id="cb122-6"><a href="#cb122-6" aria-hidden="true" tabindex="-1"></a>            <span class="cf">else</span>:</span>
+<span id="cb122-7"><a href="#cb122-7" aria-hidden="true" tabindex="-1"></a>                <span class="va">self</span>[item] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb122-8"><a href="#cb122-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb122-9"><a href="#cb122-9" aria-hidden="true" tabindex="-1"></a>x <span class="op">=</span> Counter([<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>])</span>
+<span id="cb122-10"><a href="#cb122-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(x)</span>
+<span id="cb122-11"><a href="#cb122-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">type</span>(x))</span>
+<span id="cb122-12"><a href="#cb122-12" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> key, val <span class="kw">in</span> x.items():</span>
+<span id="cb122-13"><a href="#cb122-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(key, val) </span></code></pre></div>
+<p>Notice that we are redefining the way the class initialization
+function works here. Instead of working the same way as the
+<code>dict</code> function, now it uses this new feature. But aside from
+that, <code>Counter</code> objects will <strong>inherit</strong> the
+same methods as a dictionary object.</p>
+<h4 id="practice-11">Practice</h4>
+<ol type="1">
+<li>Create a class called <code>Rectangle</code> that has two
+attributes: <code>length</code> and <code>width</code>. Create two
+methods called <code>perimeter</code> and <code>area</code>. Then define
+a subclass called <code>Square</code> that has its own initialization
+function. Test it to make sure that the area and perimeter functions
+still work.</li>
+</ol>
 <!--
-### Mon, Nov 25
+You should cover the **Liskov substitution principle**.  You should always make sure that the subclass is usable everywhere that the superclass can be used.  Give an example where you break this rule by overriding a method.  Then describe the correct way to override a method so that the inputs are allowed to be supertypes of the old inputs and the outputs must be subtypes of the old output.  Maybe use scale and translate methods for squares & rectangles?  
+-->
+<!--
+See this comment <https://stackoverflow.com/questions/18405618/extending-built-in-python-dict-class> to understand the `super(Counter, self).__init__()` line.
 
+
+<!--
 Today we introduced **inheritance**.  We started by drawing some shapes using the **Tkinter** module.  
 
 ```python

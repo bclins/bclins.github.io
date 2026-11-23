@@ -1218,6 +1218,13 @@ Fri, Nov 20 |            | **Midterm 3**
 
 Today we talked some more about how to choose the right inference technique.  
 
+<!--
+NOTE FOR NEXT TIME!
+This was surprisingly difficult.  Part of the problem is that students got confused about Yes/No answers in categorical data versus Yes/No questions which can be answered by a hypothesis test.  Maybe it would be better to just ask in question 3 if you are trying to decide if the evidence is strong/significant/not random. Don't focus on the fact that this is a yes/no question. 
+
+Also, the last 3 problems in the workshop were tough. The wording on #5 in particular is confusing.
+-->
+
 * **Workshop:** [Choosing the right technique](ChoosingRightTechnique.pdf)
 
 
@@ -1229,20 +1236,6 @@ Today we talked some more about how to choose the right inference technique.
 Today we talked about the [midterm 3 review problems](midterm3review.pdf). 
 
 
-<!--
-### Mon, Nov 24
-
-Today we talked about **statistical power**. 
-
-
-<div class="Theorem">
-**Definition.** A study is **statistically powerful** if the sample size is large enough so that random error probably won't cause a Type II error.  You can tell if test is powerful by estimating the margin of error of a confidence interval with plausible data and making sure it is smaller than the **effect size** you hope to find.  
-</div>
-
-We did this workshop in class:
-
-* **Workshop.** [Effect size & power](https://people.hsc.edu/faculty-staff/blins/StatsExamples/EffectSize.pdf)
--->
 
 - - - 
 
@@ -1255,8 +1248,17 @@ Wed, Nov 25 |            | No class (Thanksgiving break)
 Fri, Nov 27 |            | No class (Thanksgiving break)
 
 
-<!--
--->
+### Mon, Nov 24
+
+<div class="Theorem">
+#### Statistical Power 
+
+A study is **statistically powerful** if the sample size is large enough so that random error probably won't cause a Type II error.  You can tell if a test is powerful by estimating the margin of error of a confidence interval with plausible data and making sure it is smaller than the **effect size** you hope to find.  
+</div>
+
+We did this workshop in class:
+
+* **Workshop.** [Effect size & power](EffectSize.pdf)
 
 - - -
 
