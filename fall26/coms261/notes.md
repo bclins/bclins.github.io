@@ -3686,8 +3686,31 @@ registration_data = [
 ]   
 ```
 
-We also looked at this program:
+#### Important Python Modules
 
+Python has lots of important modules.  Here is a list of some popular examples. 
+
+Topic | Modules
+:---|:---
+AI, machine learning | PyTorch
+Data science, statistics | pandas
+Games | PyGame
+Graphical user interfaces | tkinter
+Graphing & data visualization | matplotlib
+Numerical computing | numpy, scipy
+
+Python libraries are often combined and they make a lot of things much easier, but each one has its own rules and learning curve.  
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.read_csv("https://bclins.github.io/fall24/cs261/average_temps.txt", sep = ";", header = None)
+plt.plot(data[1])
+plt.show()
+```
+
+<!--
 ```python
 def median(nums):
     while len(nums) < 2:
@@ -3707,19 +3730,8 @@ print(median(a))
 2. What does this program print when it is run?
 
 3. Describe two bad things about the way this median function is implemented.  
+-->
 
-#### Important Python Modules
-
-Python has lots of important modules.  Here is a list of important and popular examples. 
-
-Topic | Modules
-:---|:---
-Numerical computing | numpy, scipy
-Graphing & data visualization | matplotlib, plotly
-Data science, statistics | pandas
-AI, machine learning | PyTorch
-Graphical user interfaces | tkinter
-Games | PyGame
 
 
 
