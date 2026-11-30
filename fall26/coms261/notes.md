@@ -3686,6 +3686,7 @@ registration_data = [
 ]   
 ```
 
+<!--
 #### Important Python Modules
 
 Python has lots of important modules.  Here is a list of some popular examples. 

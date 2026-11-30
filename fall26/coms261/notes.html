@@ -5188,52 +5188,31 @@ class="sourceCode python"><code class="sourceCode python"><span id="cb123-1"><a 
 <span id="cb123-26"><a href="#cb123-26" aria-hidden="true" tabindex="-1"></a>    {<span class="st">&#39;name&#39;</span>: <span class="st">&#39;Yolanda Young&#39;</span>, <span class="st">&#39;classes&#39;</span>: [<span class="st">&#39;Hist 301&#39;</span>, <span class="st">&#39;Chem 102&#39;</span>, <span class="st">&#39;Govt 330&#39;</span>, <span class="st">&#39;Chem 101&#39;</span>, <span class="st">&#39;Econ 330&#39;</span>]},</span>
 <span id="cb123-27"><a href="#cb123-27" aria-hidden="true" tabindex="-1"></a>    {<span class="st">&#39;name&#39;</span>: <span class="st">&#39;Zachary Zimmerman&#39;</span>, <span class="st">&#39;classes&#39;</span>: [<span class="st">&#39;Biol 330&#39;</span>, <span class="st">&#39;Chem 330&#39;</span>, <span class="st">&#39;Hist 201&#39;</span>, <span class="st">&#39;Phys 490&#39;</span>, <span class="st">&#39;Chem 260&#39;</span>]}</span>
 <span id="cb123-28"><a href="#cb123-28" aria-hidden="true" tabindex="-1"></a>]   </span></code></pre></div>
-<h4 id="important-python-modules">Important Python Modules</h4>
-<p>Python has lots of important modules. Here is a list of some popular
-examples.</p>
-<table>
-<thead>
-<tr>
-<th style="text-align: left;">Topic</th>
-<th style="text-align: left;">Modules</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align: left;">AI, machine learning</td>
-<td style="text-align: left;">PyTorch</td>
-</tr>
-<tr>
-<td style="text-align: left;">Data science, statistics</td>
-<td style="text-align: left;">pandas</td>
-</tr>
-<tr>
-<td style="text-align: left;">Games</td>
-<td style="text-align: left;">PyGame</td>
-</tr>
-<tr>
-<td style="text-align: left;">Graphical user interfaces</td>
-<td style="text-align: left;">tkinter</td>
-</tr>
-<tr>
-<td style="text-align: left;">Graphing &amp; data visualization</td>
-<td style="text-align: left;">matplotlib</td>
-</tr>
-<tr>
-<td style="text-align: left;">Numerical computing</td>
-<td style="text-align: left;">numpy, scipy</td>
-</tr>
-</tbody>
-</table>
-<p>Python libraries are often combined and they make a lot of things
-much easier, but each one has its own rules and learning curve.</p>
-<div class="sourceCode" id="cb124"><pre
-class="sourceCode python"><code class="sourceCode python"><span id="cb124-1"><a href="#cb124-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
-<span id="cb124-2"><a href="#cb124-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
-<span id="cb124-3"><a href="#cb124-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb124-4"><a href="#cb124-4" aria-hidden="true" tabindex="-1"></a>data <span class="op">=</span> pd.read_csv(<span class="st">&quot;https://bclins.github.io/fall24/cs261/average_temps.txt&quot;</span>, sep <span class="op">=</span> <span class="st">&quot;;&quot;</span>, header <span class="op">=</span> <span class="va">None</span>)</span>
-<span id="cb124-5"><a href="#cb124-5" aria-hidden="true" tabindex="-1"></a>plt.plot(data[<span class="dv">1</span>])</span>
-<span id="cb124-6"><a href="#cb124-6" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div>
+<!--
+#### Important Python Modules
+
+Python has lots of important modules.  Here is a list of some popular examples. 
+
+Topic | Modules
+:---|:---
+AI, machine learning | PyTorch
+Data science, statistics | pandas
+Games | PyGame
+Graphical user interfaces | tkinter
+Graphing & data visualization | matplotlib
+Numerical computing | numpy, scipy
+
+Python libraries are often combined and they make a lot of things much easier, but each one has its own rules and learning curve.  
+
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = pd.read_csv("https://bclins.github.io/fall24/cs261/average_temps.txt", sep = ";", header = None)
+plt.plot(data[1])
+plt.show()
+```
+
 <!--
 ```python
 def median(nums):

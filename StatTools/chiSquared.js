@@ -83,13 +83,19 @@ window.onload = () => {
         const form = document.getElementById("myForm");
         const matrix = getMatrix(form.myArea.value);
         // checkMatrix(matrix);
-        console.log(matrix);
-        document.getElementById("results").innerHTML = `<h3>Results</h3><p style="font-size: 18px">χ² = ${chisq(matrix).toFixed(4)}</p>`;
-        document.getElementById("results").innerHTML += "<h4>Expected Counts</h4>";
-        document.getElementById("results").innerHTML += toTable(expCounts(matrix));
-        document.getElementById("results").innerHTML += "<h4>Chi-Squared Terms (Oᵢⱼ-Eᵢⱼ)²/Eᵢⱼ</h4>";
-        document.getElementById("results").innerHTML += toTable(chisqTerms(matrix));
-        document.getElementById("results").innerHTML += "<br><br><br><br><br><br><br><br><br><br>";
+        // console.log(matrix);
+        let results = document.getElementById("results");
+        results.innerHTML = `<h3>Results</h3><p style="font-size: 18px">χ² = ${chisq(matrix).toFixed(4)}</p>`;
+        let details = document.createElement("details");
+        results.appendChild(details);
+        details.innerHTML = `<h4>Expected Counts</h4>`;
+        details.innerHTML += toTable(expCounts(matrix));
+        details.innerHTML += `<p>These are the expected counts <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><annotation encoding="application/x-tex">E_{ij}</annotation></semantics></math> for each group, if the null hypothesis is true.</p>`
+        details.innerHTML += `<h4>
+Chi-Squared Terms</h4>`;
+        details.innerHTML += toTable(chisqTerms(matrix));
+        details.innerHTML += `<p>These are the terms <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><msub><mi>O</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>−</mo><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><msub><mi>E</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{(O_{ij} - E_{ij})^2}{E_{ij}}</annotation></semantics></math>in the formula for χ².  The sum of these terms is the χ² test statistic.</p>`
+        results.innerHTML += "<br><br><br><br><br><br><br><br><br><br>";
         return;
     }
     return;
