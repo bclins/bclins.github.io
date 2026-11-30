@@ -32,6 +32,9 @@ header-includes: |
 
 ### Announcements
 
+* Practical exam materials: [schedule](PracticalExamSchedule.html), [review problems](PracticalExam.pdf)
+* The final exam will be on **Saturday, December 12** from 2 - 5pm. 
+* Final exam materials: [review problems](https://bclins.github.io/fall24/cs261/practicefinal.pdf)
 * Midterm 2 materials: [review problems](midterm2review.pdf), [cheat sheet & study guide](CheatSheet.pdf)
 * Midterm 1 materials: [review problems](midterm1review.pdf)
 * Student tutors are available Monday & Thursday nights from 8 - 10pm in Pauley 100.

@@ -1273,9 +1273,8 @@ Wed, Dec 2  | [6.4][6.4] | Testing association with chi-squared
 Fri, Dec 4  |            | Chi-squared caveats
 Mon, Dec 7  |  | Last day, recap & review
 
-<!--
 
-### Mon, Apr 20
+### Mon, Nov 30
 
 This week we are going to introduce one more inference technique known as the **chi-squared test for association**.  The $\chi^2$ statistic let's you measure if an association between two categorical variables is statistically significant.  Before we talked about the statistic, we looked at **two-way tables**.  We talked about how to find row and column percentages in a two-way table.  
 
@@ -1303,9 +1302,9 @@ An association between two categorical variables is statistically significant if
 * $H_0$: There is no association (in the population)
 * $H_A$: There is an association (in the population)
 
-To determine whether or not to reject $H_0$, [use a computer](https://people.hsc.edu/faculty-staff/blins/StatsTools/chiSquared.html) to find the $\chi^2$ statistic for the two-way table.  If $H_0$ is true, then the $\chi^2$ statistic should follow a **χ² distribution** with **degrees of freedom** equal to:
+To determine whether or not to reject $H_0$, [use a computer](https://bclins.github.io/StatTools/chiSquared.html) to find the $\chi^2$ statistic for the two-way table.  If $H_0$ is true, then the $\chi^2$ statistic should follow a **χ² distribution** with **degrees of freedom** equal to:
 $$dF = (\# \text{rows} - 1) \cdot (\# \text{columns} - 1).$$
-You can use the [χ² distribution app](https://homepage.divms.uiowa.edu/~mbognar/applets/chisq.html) to find the corresponding p-value. 
+You can use the [χ² distribution app](https://mabognar.github.io/apps/chisq.html) to find the corresponding p-value. 
 </div>
 
 3. The two-way table above has a chi-squared statistic of $\chi^2 = 226.6$.  How many degrees of freedom does the table have and what is the corresponding p-value? 
@@ -1322,8 +1321,9 @@ You can use the [χ² distribution app](https://homepage.divms.uiowa.edu/~mbogna
     </table>
     </center>
 
-    This table has $\chi^2 = 15.6$.  Is this strong evidence that AZT works better than a placebo? G
+    This table has $\chi^2 = 15.6$.  Is this strong evidence that AZT works better than a placebo? 
 
+<!-- 
 ### Wed, Apr 22
 
 Today we talked some more about the $\chi^2$-test for association.  We mentioned that the $\chi^2$-distribution has these features:

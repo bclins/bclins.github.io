@@ -3642,7 +3642,89 @@ Thu, Dec 3  |  | Practical exams
 Fri, Dec 4  |  | Practical exams
 Mon, Dec 7  |  | Review
 
+
+### Mon, Nov 30
+
+Today we discussed the [schedule for the practical exams](PracticalExamSchedule.html).  We also talked about the final exam which will be on Saturday, Dec 12 from 2:00 - 5:00pm.  Here are some [final exam review problems](https://bclins.github.io/fall24/cs261/practicefinal.pdf).
+
+#### Practice
+
+Last time we talked about about making a Counter class that inherits properties of a dictionary. Python has a module called `collections` that contains a `Counter` class.  Import that class and use it to answer the following question about the registration data below.
+
+1. Write a loop through the registration data that creates a Counter object for each student's classes. 
+
+2. Add an accumulator variable `total_counts` that will keep track of how many students are signed up for each class. To create an empty Counter use the command `Counter()`. 
+
+```python
+registration_data = [
+    {'name': 'Alice Adams', 'classes': ['Engl 490', 'Span 330', 'Phys 260', 'Engl 450', 'Math 260']}, 
+    {'name': 'Bob Brown', 'classes': ['Biol 450', 'Govt 330', 'Fren 301', 'Germ 101', 'Phys 450']}, 
+    {'name': 'Charlie Clark', 'classes': ['Span 490', 'Span 201', 'Germ 260', 'Hist 301', 'Govt 301']}, 
+    {'name': 'Daisy Davis', 'classes': ['Govt 201', 'Span 201', 'Hist 260', 'Math 201', 'Chem 101']}, 
+    {'name': 'Edward Evans', 'classes': ['Biol 450', 'Fren 450', 'Econ 102', 'Fren 260', 'Fren 330']},
+    {'name': 'Fiona Foster', 'classes': ['Hist 330', 'Hist 490', 'Chem 101', 'Germ 490', 'Econ 102']},
+    {'name': 'George Green', 'classes': ['Span 330', 'Hist 260', 'Chem 301', 'Govt 490', 'Govt 102']},
+    {'name': 'Hannah Hill', 'classes': ['Biol 490', 'Fren 301', 'Engl 260', 'Engl 301', 'Germ 450']},
+    {'name': 'Isaac Ives', 'classes': ['Span 330', 'Econ 201', 'Fren 330', 'Biol 450', 'Math 260']},
+    {'name': 'Jessica Johnson', 'classes': ['Engl 201', 'Econ 102', 'Span 101', 'Govt 330', 'Chem 490']},
+    {'name': 'Kevin King', 'classes': ['Biol 330', 'Span 260', 'Biol 260', 'Germ 301', 'Math 102']},
+    {'name': 'Lily Lewis', 'classes': ['Span 301', 'Biol 102', 'Math 330', 'Fren 450', 'Engl 101']},
+    {'name': 'Michael Miller', 'classes': ['Biol 450', 'Fren 102', 'Fren 201', 'Phys 102', 'Math 102']},
+    {'name': 'Nora Nelson', 'classes': ['Math 260', 'Fren 101', 'Biol 101', 'Engl 301', 'Germ 260']},
+    {'name': 'Oliver Owens', 'classes': ['Econ 260', 'Fren 450', 'Biol 260', 'Engl 490', 'Germ 330']},
+    {'name': 'Patricia Parker', 'classes': ['Phys 101', 'Fren 201', 'Hist 201', 'Germ 330', 'Germ 102']},
+    {'name': 'Quinn Quinn', 'classes': ['Biol 301', 'Econ 260', 'Biol 101', 'Biol 201', 'Span 101']},
+    {'name': 'Rachel Roberts', 'classes': ['Biol 450', 'Econ 301', 'Chem 330', 'Germ 260', 'Span 490']},
+    {'name': 'Samuel Smith', 'classes': ['Hist 260', 'Econ 101', 'Germ 301', 'Govt 301', 'Math 450']},
+    {'name': 'Tina Taylor', 'classes': ['Govt 450', 'Hist 101', 'Span 201', 'Fren 330', 'Hist 201']},
+    {'name': 'Ulysses Underwood', 'classes': ['Engl 201', 'Phys 101', 'Engl 101', 'Econ 260', 'Chem 260']},
+    {'name': 'Vanessa Vincent', 'classes': ['Econ 201', 'Span 101', 'Engl 201', 'Math 260', 'Phys 301']},
+    {'name': 'William Wilson', 'classes': ['Math 490', 'Math 201', 'Biol 102', 'Germ 260', 'Germ 102']},
+    {'name': 'Xavier Xander', 'classes': ['Germ 301', 'Govt 101', 'Govt 102', 'Chem 490', 'Hist 102']}, 
+    {'name': 'Yolanda Young', 'classes': ['Hist 301', 'Chem 102', 'Govt 330', 'Chem 101', 'Econ 330']},
+    {'name': 'Zachary Zimmerman', 'classes': ['Biol 330', 'Chem 330', 'Hist 201', 'Phys 490', 'Chem 260']}
+]   
+```
+
+We also looked at this program:
+
+```python
+def median(nums):
+    while len(nums) < 2:
+        nums.pop(0) # This removes the first item from a list
+        nums.pop()  # This removes the last item from a list
+    if len(nums) == 2:
+        return sum(nums) / 2
+    else: 
+        return nums[0]
+
+a = [2, 4, 6, 8, 10, 12]
+print(median(a))
+```
+
+1. What is the value of the list `nums` each time the while-loop condition is checked?
+
+2. What does this program print when it is run?
+
+3. Describe two bad things about the way this median function is implemented.  
+
+#### Important Python Modules
+
+Python has lots of important modules.  Here is a list of important and popular examples. 
+
+Topic | Modules
+:---|:---
+Numerical computing | numpy, scipy
+Graphing & data visualization | matplotlib, plotly
+Data science, statistics | pandas
+AI, machine learning | PyTorch
+Graphical user interfaces | tkinter
+Games | PyGame
+
+
+
 <!--
+
 
 ### Mon, Dec 2
 
