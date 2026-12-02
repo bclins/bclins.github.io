@@ -1323,8 +1323,7 @@ You can use the [χ² distribution app](https://mabognar.github.io/apps/chisq.ht
 
     This table has $\chi^2 = 15.6$.  Is this strong evidence that AZT works better than a placebo? 
 
-<!-- 
-### Wed, Apr 22
+### Wed, Dec 2
 
 Today we talked some more about the $\chi^2$-test for association.  We mentioned that the $\chi^2$-distribution has these features:
 
@@ -1334,7 +1333,16 @@ Today we talked some more about the $\chi^2$-test for association.  We mentioned
 The assumptions for the $\chi^2$-test are:
 
 1. **No Bias**: Data should come from a simple random sample. 
-2. **Normality**: Sample should have at least 5 individuals in each cell of the two-way table.  
+2. **Normality**: The **expected counts** in each cell should be at least five. 
+
+We talked about how to check the last condition by using the formula for the expected count in row $i$, column $j$ if the null hypothesis is true:
+$$E_{ij} = \frac{\text{Row total} \, \times \, \text{Column total}}{\text{Table total}}$$
+
+* **Workshop:** [Chi-squared test](ChisqWorkshop.pdf)
+
+
+<!--
+### Fri, Dec 4
 
 We did the following example where the $\chi^2$-test is inconclusive:
 
@@ -1350,11 +1358,6 @@ We did the following example where the $\chi^2$-test is inconclusive:
     </center>
 
     This table has $\chi^2 = 0.46$.  Is there a statistically significant association between the two variables in this two way table?  What are the two variables?  
-
-
-* **Workshop:** [Chi-squared test](http://people.hsc.edu/faculty-staff/blins/StatsExamples/ChiSqWorkshop.pdf)
-
-### Fri, Apr 24
 
 Today we talked some more about how to choose the right inference technique.  
 
