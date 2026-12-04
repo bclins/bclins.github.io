@@ -31,6 +31,7 @@ header-includes: |
 
 ### Announcements
 
+* Final exam materials: [review problems](finalreview.pdf), [formula sheet](finalformulas.pdf)
 * [Project 3](Project3.pdf) is due in class on **Monday, December 7**.
 * Midterm 3 materials: [review problems](https://bclins.github.io/fall26/math121/midterm3review.pdf), [formula sheet](https://bclins.github.io/fall25/math121/finalformulas.pdf), [major concepts](concepts.pdf)
 * Midterm 2 materials: [review problems](https://bclins.github.io/fall25/math121/midterm2review.pdf),  [solutions](https://bclins.github.io/fall25/math121/midterm2reviewSolutions.pdf), [formula sheet](https://bclins.github.io/fall25/math121/midterm2formulas.pdf)

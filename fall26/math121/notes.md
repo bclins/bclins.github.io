@@ -1341,10 +1341,9 @@ $$E_{ij} = \frac{\text{Row total} \, \times \, \text{Column total}}{\text{Table 
 * **Workshop:** [Chi-squared test](ChisqWorkshop.pdf)
 
 
-<!--
 ### Fri, Dec 4
 
-We did the following example where the $\chi^2$-test is inconclusive:
+Here is an example where the $\chi^2$-test is inconclusive:
 
 1. The 2008 General Social Survey asked people if they were "very happy", "pretty happy", or "not too happy" with their lives.  Here are the results broken down by gender. 
 
@@ -1359,12 +1358,6 @@ We did the following example where the $\chi^2$-test is inconclusive:
 
     This table has $\chi^2 = 0.46$.  Is there a statistically significant association between the two variables in this two way table?  What are the two variables?  
 
-Today we talked some more about how to choose the right inference technique.  
-
-* **Workshop:** [Choosing the right technique](http://people.hsc.edu/faculty-staff/blins/StatsExamples/ChoosingRightTechnique2.pdf)
-
-
-* **Example:** [Flow chart: How to choose the right method](https://bclins.github.io/fall25/math121/choosingRightMethod.pdf)
 
 <!--
 ### Fri, Apr 24
